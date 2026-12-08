@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Страница товара учебного интернет-магазина.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Товар — Учебный интернет-магазин">
+  <meta property="og:description" content="Подробная информация о товаре учебного интернет-магазина.">
+  <meta property="og:image" content="https://mumumel.github.io/kr1-html-css-shop/images/preview.jpg">
+  <meta property="og:url" content="https://mumumel.github.io/kr1-html-css-shop/product.html">
+  <title>Товар — Учебный интернет-магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/product.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="index.html">ShopProject</a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="product.html">Товар</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заказ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumbs" aria-label="Хлебные крошки">
+      <a class="breadcrumbs__link" href="index.html">Главная</a>
+      <a class="breadcrumbs__link" href="catalog.html">Каталог</a>
+      <span class="breadcrumbs__current">Товар</span>
+    </nav>
+
+    <section class="section product">
+      <div class="product__media">
+        <span class="product-card__badge" data-type="hit">Хит</span>
+        <img
+              class="product-card__image"
+              src="images/product-1.jpg"
+              srcset="images/product-1-480.jpg 480w,
+                      images/product-1-640.jpg 640w,
+                      images/product-1-960.jpg 960w"
+              sizes="(max-width: 639px) 100vw,
+                      (max-width: 1023px) 50vw,
+                      33vw"
+              alt="Аркана на DrowRanger — скин для героя Dota 2"
+              width="640"
+              height="480"
+              loading="lazy"
+            >
+      </div>
+
+      <div class="product__info">
+        <h1 class="product__title">Название товара</h1>
+        <p class="product__price">Стоимость товара</p>
+        <p class="product__description">
+          Краткое описание учебного товара. Здесь размещается подробная
+          информация о характеристиках, комплектации и условиях доставки.
+        </p>
+
+        <dl class="product__specs">
+          <dt>Артикул</dt>
+          <dd>SKU-001</dd>
+          <dt>Категория</dt>
+          <dd>Популярные</dd>
+          <dt>Наличие</dt>
+          <dd>В наличии</dd>
+        </dl>
+
+        <div class="product__actions">
+          <a
+            class="button button--primary"
+            href="order.html?id=1"
+          >
+            Оформить заказ
+          </a>
+          <a class="button button--secondary" href="catalog.html">Назад в каталог</a>
+        </div>
+      </div>
+    </section>
+
+        <section class="section">
+      <h2>Характеристики товара</h2>
+      <div class="table-wrapper">
+        <table class="product-table">
+          <caption>Таблица характеристик учебного товара</caption>
+          <thead>
+            <tr>
+              <th scope="col">Параметр</th>
+              <th scope="col">Значение</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Артикул</td>
+              <td id="spec-sku">SKU-001</td>
+            </tr>
+            <tr>
+              <td>Категория</td>
+              <td id="spec-category">Популярные</td>
+            </tr>
+            <tr>
+              <td>Цена</td>
+              <td id="spec-price">1000 руб.</td>
+            </tr>
+            <tr>
+              <td>Наличие</td>
+              <td id="spec-stock">В наличии</td>
+            </tr>
+            <tr>
+              <td>Гарантия</td>
+              <td>12 месяцев</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <aside class="aside-info">
+      <h2>Информация для студентов</h2>
+      <p>
+        Страница товара демонстрирует семантическую разметку карточки,
+        таблицу характеристик, хлебные крошки и интеграцию с формой заказа
+        на отдельной странице <code>order.html</code>.
+      </p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Учебный проект. Все права защищены.</p>
+    <p>Дисциплина: фронтенд и бэкенд разработка</p>
+  </footer>
+
+</body>
+</html>
